@@ -1,0 +1,5 @@
+{
+  "name": "Wellness network",
+  "description": "A dashboard for a wellness SNS marketing self-help group to track weekly blog and Threads posts, share progress, and generate content ideas with AI.",
+  "requestFramePermissions": []
+}
